@@ -10,6 +10,18 @@ authors:
   - name: Dariush Mollet
     affiliation: 1
     orcid: 0009-0003-9911-025X
+  - name: Matthias Ostermaier
+    affiliation: 1
+    orcid: 0000-0002-4290-9410
+  - name: Thomas Bock
+    affiliation: 1
+    orcid: 0000-0002-9314-5318
+  - name: Katarzyna Buczak 
+    affiliation: 1
+    orcid: 0009-0009-1147-140X
+  - name: Danilo Ritz
+    affiliation: 1
+    orcid: 0009-0004-8603-9754
   - name: Alexander Schmidt
     affiliation: 1
     orcid: 0000-0002-3149-2381
